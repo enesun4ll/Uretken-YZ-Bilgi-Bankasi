@@ -32,5 +32,6 @@ Duygu:
 ## İlgili notlar
 - [[Few-Shot-Prompting]]
 - [[Prompt-Muhendisligi]]
+- [[Zero-Shot-Prompting]]
 
 #uygulama

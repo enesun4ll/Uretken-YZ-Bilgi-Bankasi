@@ -12,6 +12,7 @@ Zero-shot prompting'de modele hiçbir örnek verilmeden yalnızca görev talimat
 - [[Prompt-Muhendisligi]]
 - [[Buyuk-Dil-Modeli]]
 - [[Duygu-Analizi-Denemesi]]
+- [[Zero-Shot-Prompting]]
 ## Kısa örnek
 Few-shot prompting'i denemek için bir yapay zekâ aracına aynı cümlenin duygusunu iki şekilde sordum. Önce örnek vermeden sorduğumda model, duyguyu doğru bilse de kalın yazı, parantez içi eş anlamlı ifade ve fazladan bir açıklama içeren uzun bir yanıt verdi. Ardından iki örnek girdi-çıktı çifti ekleyip sorduğumda ise ekstra hiçbir açıklama eklemeden yalnızca beklenen kalıpta, tek kelimelik "Olumlu" cevabını üretti. Bu denemede örnek vermek, tespit edilen duyguyu değil; cevabın biçimini ve format tutarlılığını doğrudan etkiledi.
 
