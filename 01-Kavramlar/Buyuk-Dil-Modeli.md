@@ -7,5 +7,7 @@ HTML ve CSS ile bir web sayfası tasarlarken mobil görünümde kartların ekran
 - [[Prompt-Muhendisligi]]
 - [[Few-Shot-Prompting]]
 - [[Token]]
+- [[Halusinasyon]]
+- 
 
 #temel
