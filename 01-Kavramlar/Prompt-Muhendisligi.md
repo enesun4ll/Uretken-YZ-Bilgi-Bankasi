@@ -12,6 +12,7 @@ Kötü bir prompt belirsiz, bağlamsız ve yoruma açıktır; modeli tahminde bu
 - [[Buyuk-Dil-Modeli]]
 - [[Few-Shot-Prompting]]
 - [[Token]]
+- [[Chain-of-Thought]]
 
 ## Kısa örnek
 Bir web sayfası için sadece _"Ürün kartı tasarımı yap"_ yazdığımda, model rastgele renkler içeren ve mobil ekranlarda bozulan sıradan bir HTML şablonu üretti. İstediğimi _"Minimalist dark mode temasında, yalnızca HTML ve CSS kullanarak mobilde alt alta dizilen, fareyle üzerine gelince hafif büyüyen bir ürün kartı kodu yaz"_ şeklinde detaylandırdığımda ise doğrudan projeme ekleyebileceğim temiz bir sonuç aldım.
