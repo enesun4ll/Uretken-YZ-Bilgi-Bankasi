@@ -9,6 +9,8 @@ Yapay zekâ sistemleri metinleri doğrudan kelimeler hâlinde değil, sayısal k
 ## İlgili notlar
 - [[Buyuk-Dil-Modeli]]
 - [[Prompt-Muhendisligi]]
+- [[Context-Window]]
+- 
 
 ## Kısa örnek
 Bir web projesinin HTML ve CSS kodlarını düzenlerken aynı sohbet üzerinden arka arkaya çok sayıda revizyon istedim ve konuşma oldukça uzadı. Bir süre sonra modelin, sohbetin en başında verdiğim "mevcut düzeni koru, sadece ilgili bölümü güncelle" kuralını artık dikkate almadığını; üstelik uzun bir kod bloğunu da tamamlanmadan ortasında kestiğini fark ettim. Bunun büyük olasılıkla token sınırına yaklaşmaktan kaynaklandığını düşünerek, sadece güncel kodu alıp yeni bir oturum açtım ve sorun çözüldü.
