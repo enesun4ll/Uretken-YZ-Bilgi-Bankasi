@@ -37,6 +37,13 @@ Bu kasa, Obsidian ve Git/GitHub kullanarak hazırladığım kişisel bilgi banka
 - [[2026-12-03]]
 - [[2026-12-04]]
 
+## Versiyonlar (Sürüm Geçmişi)
+- [[Surum-Gecmisi]]
+- [[v1.0-Temel-Kurulum]]
+- [[v1.1-Prompt-ve-Uygulama]]
+- [[v2.0-Is-Akisi-ve-Kontrol]]
+- [[v2.1-Final-ve-Dokumantasyon]]
+
 ## Kullanılan Etiketler
 - `#temel` — Kavram ve teknik notları
 - `#uygulama` — Pratik deneme kayıtları
