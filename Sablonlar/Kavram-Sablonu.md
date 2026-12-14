@@ -1,14 +1,14 @@
 # Kavram Adı
-(Kavramın ne olduğunu 2-4 cümleyle kendi cümlelerinle yaz.)
+(Kavramın ne olduğunu yaz.)
 
 ## Nasıl çalışır?
-(Kavramın çalışma mantığını kısaca anlat.)
+(Kavramın çalışma mantığını anlat.)
 
 ## İlgili notlar
 - [[]]
 - [[]]
 
 ## Kısa örnek
-(Kendi yaşadığın ya da denediğin küçük bir örnek.)
+(Yaşadığın ya da denediğin bir örnek.)
 
 #temel
